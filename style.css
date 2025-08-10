@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1a1433, #3a2d57);
+    color: #f5f0ff;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 80px;
+    background: rgba(26, 20, 51, 0.95);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    gap: 30px;
+    position: fixed;
+    height: 100%;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.nav-links a {
+    color: #e9ddff;
+    text-decoration: none;
+    font-size: 14px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #b48aff;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: auto;
+    padding-bottom: 20px;
+}
+
+.social-links img {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0) invert(1);
+    transition: 0.3s;
+}
+
+.social-links img:hover {
+    filter: drop-shadow(0 0 5px #b48aff);
+}
+
+/* Main Content */
+main {
+    margin-left: 80px; /* space for sidebar */
+    flex: 1;
+}
+
+/* Sections */
+.section {
+    padding: 100px 50px;
+    min-height: 100vh;
+}
+
+.section h2 {
+    font-size: 2.5rem;
+    color: #c5a3ff;
+    margin-bottom: 20px;
+}
+
+.section p {
+    line-height: 1.6;
+    color: #e5d9ff;
+}
+
+/* Hero Section Layout */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(180, 138, 255, 0.4);
+    transition: transform 0.4s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 35px rgba(197, 163, 255, 0.6);
+}
+
+.btn {
+    background-color: #8c6cff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+.btn:hover {
+    background-color: #a88bff;
+}
+
+.rating {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.rating-logo {
+    width: 24px;
+    height: 24px;
+}
